@@ -1,0 +1,5 @@
+kafka-python==2.0.6
+confluent_kafka
+aws-msk-iam-sasl-signer-python
+pyiceberg[pyarrow,pandas,glue]
+boto3

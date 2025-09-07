@@ -1,0 +1,37 @@
+[
+  {
+    "Name": "model",
+    "Type": "string",
+    "Comment": ""
+  },
+  {
+    "Name": "deviceid",
+    "Type": "string",
+    "Comment": ""
+  },
+  {
+    "Name": "interface",
+    "Type": "string",
+    "Comment": ""
+  },
+  {
+    "Name": "interfacestatus",
+    "Type": "string",
+    "Comment": ""
+  },
+  {
+    "Name": "cpuusage",
+    "Type": "int",
+    "Comment": ""
+  },
+  {
+    "Name": "memoryusage",
+    "Type": "int",
+    "Comment": ""
+  },
+  {
+    "Name": "event_time",
+    "Type": "timestamp",
+    "Comment": ""
+  }
+]
